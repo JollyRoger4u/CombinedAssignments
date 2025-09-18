@@ -1,0 +1,31 @@
+header{
+    text-align: center;
+    background-color: #3c3ce8;
+    color: #fff;
+    padding: 10px;
+    list-style: none;
+    font-size: 24px;
+}
+header li{
+    list-style: none;
+}
+header li a{
+    text-decoration: none;
+    color: #fff;
+    transition: font-size , 0.5s;
+}
+header li a:hover{
+    font-size: 20px;
+}
+
+section{
+    margin: auto;
+    text-align: center;
+    width: 1024px;
+    font-size: 20px;
+}
+
+footer{
+    position: sticky;
+    bottom: 0;
+}

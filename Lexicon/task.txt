@@ -1,0 +1,13 @@
+
+
+build a shop
+
+quantity price.
+
+array
+map
+set
+switch
+total cost
+pay with what
+change

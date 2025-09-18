@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>The tip-top-ship-shop</title>
+    <link rel="stylesheet" href="shopStyle.css" />
+  </head>
+  <body>
+    <section>
+      <div id="storeTop">
+        <h1 id="shopHead">Welcome to out tip-top-ship-shop</h1>
+        <label for="num1">Product:</label>
+        <input type="text" id="num1" placeholder="" autofocus />
+        <button id="storeBtn" onclick="store()">Store products</button>
+      </div>
+      <div id="productDiv" class="hidden">
+        <h2>Products</h2>
+
+        <div class="prodItemDiv">
+          <label id="prodLabel1" for="price1"
+            >Set the price for the product:
+          </label>
+          <p id="prod1"></p>
+          <p id="quant1" class="hidden">quantity:</p>
+          <input id="price1" type="number" />
+        </div>
+        <br />
+        <div class="prodItemDiv">
+          <label id="prodLabel2" for="price2"
+            >Set the price for the product:
+          </label>
+          <p id="prod2"></p>
+          <p id="quant2" class="hidden">quantity:</p>
+          <input id="price2" type="number" />
+        </div>
+        <br />
+        <div class="prodItemDiv">
+          <label id="prodLabel3" for="price3"
+            >Set the price for the product:
+          </label>
+          <p id="prod3"></p>
+          <p id="quant3" class="hidden">quantity:</p>
+          <input id="price3" type="number" />
+        </div>
+        <br />
+        <div class="prodItemDiv">
+          <label id="prodLabel4" for="price4"
+            >Set the price for the product:
+          </label>
+          <p id="prod4"></p>
+          <p id="quant4" class="hidden">quantity:</p>
+          <input id="price4" type="number" />
+        </div>
+        <br />
+        <div class="prodItemDiv">
+          <label id="prodLabel5" for="price5"
+            >Set the price for the product:
+          </label>
+          <p id="prod5"></p>
+          <p id="quant5" class="hidden">quantity:</p>
+          <input id="price5" type="number" />
+        </div>
+        <br />
+        <button id="priceButton" onclick="setPrice()">set price</button>
+        <button id="addToCart" onclick="setQuantity()">add to cart</button>
+          <button id="checkout" onclick="checkout()">checkout</button>
+          <p class="hidden" id="totalCost">total cost:</p>
+
+      </div>
+        <div id="checkoutDiv" class="hidden">
+            <p class="hidden" id="checkoutCost">total cost:</p>
+            <label for="paymentAmount">How would you like to pay?</label>
+            <input type="number" id="paymentAmount" />
+            <button id="payBtn" onclick="payHandler()">checkout</button>
+        </div>
+    </section>
+
+    <script src="shopTask.js"></script>
+  </body>
+</html>
